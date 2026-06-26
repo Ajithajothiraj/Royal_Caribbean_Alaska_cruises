@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="2" passed="2" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-06-16T11:15:46 IST" name="Suite" finished-at="2026-06-16T11:17:25 IST" duration-ms="99118">
+    <groups>
+    </groups>
+    <test started-at="2026-06-16T11:15:46 IST" name="EdgeTest" finished-at="2026-06-16T11:16:42 IST" duration-ms="55879">
+      <class name="TestCase.TestPages">
+        <test-method is-config="true" signature="setup(java.lang.String)[pri:0, instance:TestCase.TestPages@1573f9fc]" started-at="2026-06-16T11:15:46 IST" name="setup" finished-at="2026-06-16T11:16:02 IST" duration-ms="15597" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[edge]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="tests()[pri:0, instance:TestCase.TestPages@1573f9fc]" started-at="2026-06-16T11:16:02 IST" name="tests" finished-at="2026-06-16T11:16:30 IST" duration-ms="28649" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tests -->
+        <test-method is-config="true" signature="captureFailure(org.testng.ITestResult)[pri:0, instance:TestCase.TestPages@1573f9fc]" started-at="2026-06-16T11:16:30 IST" name="captureFailure" finished-at="2026-06-16T11:16:30 IST" duration-ms="6" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=tests status=SUCCESS method=TestPages.tests()[pri:0, instance:TestCase.TestPages@1573f9fc] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- captureFailure -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:TestCase.TestPages@1573f9fc]" started-at="2026-06-16T11:16:30 IST" name="tearDown" finished-at="2026-06-16T11:16:42 IST" duration-ms="11567" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- TestCase.TestPages -->
+    </test> <!-- EdgeTest -->
+    <test started-at="2026-06-16T11:16:42 IST" name="ChromeTest" finished-at="2026-06-16T11:17:25 IST" duration-ms="43214">
+      <class name="TestCase.TestPages">
+        <test-method is-config="true" signature="setup(java.lang.String)[pri:0, instance:TestCase.TestPages@45c7e403]" started-at="2026-06-16T11:16:42 IST" name="setup" finished-at="2026-06-16T11:16:54 IST" duration-ms="12069" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="tests()[pri:0, instance:TestCase.TestPages@45c7e403]" started-at="2026-06-16T11:16:54 IST" name="tests" finished-at="2026-06-16T11:17:19 IST" duration-ms="25072" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tests -->
+        <test-method is-config="true" signature="captureFailure(org.testng.ITestResult)[pri:0, instance:TestCase.TestPages@45c7e403]" started-at="2026-06-16T11:17:19 IST" name="captureFailure" finished-at="2026-06-16T11:17:19 IST" duration-ms="1" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=tests status=SUCCESS method=TestPages.tests()[pri:0, instance:TestCase.TestPages@45c7e403] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- captureFailure -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:TestCase.TestPages@45c7e403]" started-at="2026-06-16T11:17:19 IST" name="tearDown" finished-at="2026-06-16T11:17:25 IST" duration-ms="6065" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- TestCase.TestPages -->
+    </test> <!-- ChromeTest -->
+  </suite> <!-- Suite -->
+</testng-results>

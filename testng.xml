@@ -1,0 +1,19 @@
+
+
+<suite name="Suite" >
+
+    <test name="EdgeTest">
+        <parameter name="browser" value="edge"/>
+        <classes>
+            <class name="TestCase.TestPages"/>
+        </classes>
+    </test>
+
+     <test name="ChromeTest">
+        <parameter name="browser" value="chrome"/>
+        <classes>
+            <class name="TestCase.TestPages"/>
+        </classes>
+    </test> 
+
+</suite>
